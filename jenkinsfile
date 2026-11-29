@@ -2,6 +2,13 @@ pipeline {
     agent any
 
     stages {
+        // This is a comment
+        /*
+            option 2
+            line1
+            line2
+            and ect.....
+        */
         stage('Build') {
             agent {
                 docker {
